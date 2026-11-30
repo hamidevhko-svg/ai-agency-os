@@ -7,5 +7,10 @@
 - Existing free tools only; no new spending or subscriptions.
 - Bounded daily work; no polling or unsupported hourly schedule.
 - External/irreversible actions require approval.
-- Slack `#general` is the executive exchange; ChatGPT is the technical workspace; GitHub is durable memory. The daily workflow reads relevant Slack messages and posts an executive summary, but it is not a full instant transcript-sync integration.
-- M2 status refinement is based on recent Slack and limited GitHub evidence. Public repo excludes exact financial figures and personal health/medication details.
+- Slack `#general` is executive exchange; ChatGPT is technical workspace; GitHub is durable memory. The daily workflow reads relevant Slack messages and posts a concise executive summary, but is not full instant transcript synchronization.
+- M2 status refinement based on recent Slack and limited GitHub evidence. Public repo excludes exact financial figures and personal health/medication details.
+
+## 2026-12-01
+- M3 defines a capacity-aware daily check-in with no more than three priorities, tangible next actions, time-boxes, definitions of done, and a close/handoff.
+- Recovery after disruption is intentionally non-punitive: no catch-up debt; restart with a small action and reset capacity.
+- Sensitive personal details remain excluded from public repository records.
