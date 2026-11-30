@@ -1,1 +1,18 @@
-# Decision Log\n\n## 2026-11-29\n- Central workspace: `hamidevhko-svg/ai-agency-os`.\n- One coordinator with documented domain tasks; no parallel agents.\n- GitHub is durable memory; progress is milestone-based.\n- Existing free tools only; no new spending/subscriptions.\n- Bounded daily work; no polling or unsupported hourly schedule.\n- External/irreversible actions require approval.\n- Slack `#general` is executive exchange; ChatGPT is technical workspace; GitHub is durable memory. The daily workflow reads relevant Slack messages and posts a concise report, not a full transcript sync.\n\n## 2026-12-01\n- M3 defines capacity-aware check-in, max three priorities, concrete next actions/time-boxes, and recovery without catch-up debt.\n- Sensitive personal details stay out of public repository records.\n- M4 separates received income from expected/invoiced/booked amounts and uses evidence-based private reconciliation.\n- M5 reception rules: minimum data, limited follow-up, explicit no-contact stop, receptionist/clinician role separation, escalation, and aggregate-only reporting.\n- No telephony vendor, paid integration, or external contact was initiated; workflows/templates only.\n- M6 audit completed: campaign is BLOCKED/pre-launch because live landing page/form, actual capacity and terms, consent/privacy controls, crisis pathways, and measurement implementation/sign-off were not evidenced as cleared. Audit and measurement spec recorded in private campaign repo.\n- No public launch, paid promotion, tracking installation, or external communication initiated.\n- M7 is next; M6 audit completion must not be interpreted as campaign readiness.\n
+# Decision Log
+
+## 2026-11-29
+- Central workspace: `hamidevhko-svg/ai-agency-os`.
+- One coordinator with documented domain tasks; no parallel agents.
+- GitHub is durable memory; progress is milestone-based.
+- Existing free tools only; no new spending/subscriptions.
+- Bounded daily work; no polling or unsupported hourly scheduling.
+- External/irreversible actions require approval.
+- Slack `#general` is executive exchange; ChatGPT is technical workspace; GitHub is durable memory. Reports are concise, not full transcript sync.
+
+## 2026-12-01
+- M3: capacity-aware check-in, max three priorities, specific next actions/time-boxes, recovery without catch-up debt.
+- Sensitive personal details remain out of public repository records.
+- M4: received income separated from expected/booked/invoiced amounts; private evidence-based reconciliation.
+- M5: minimal reception data, limited follow-up, no-contact respected, role separation and aggregate-only reports. No telephony vendor or paid integration.
+- M6 audit completed: campaign BLOCKED/pre-launch due to missing evidence/signoff. Audit documented in private campaign repo. No launch, paid promotion, tracking installation or external communication.
+- M7: Starter content pipeline template committed. The source repository and precise backlog issues for the content task were not verified; next work is source verification before drafting.
