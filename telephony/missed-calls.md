@@ -1,6 +1,1 @@
-# Missed Calls Log
-
-| تاریخ | شناسه امن | اولویت | مسئول | وضعیت | نتیجه/پیگیری |
-|---|---|---|---|---|---|
-
-شماره کامل و داده حساس در مخزن عمومی ثبت نشود.
+# Missed Calls Log\n\nUse a private operational ledger, not this public repo, for identifiable records. This public template is structure only.\n\n| Date | Non-identifying lead code | Priority | Owner | Status | Outcome / next step |\n|---|---|---|---|---|---|\n\n## Status values\n- New: missed call/request captured; no contact attempted yet.\n- Attempted: one permitted return-contact attempt made.\n- Reached: caller reached; next disposition recorded.\n- Booked: appointment confirmed; avoid recording clinical details here.\n- Waiting: caller requested a specific time or action.\n- Closed: no further action requested or allowed.\n- Escalate: safety, complaint, privacy, or clinical concern routed to qualified staff.\n\nNever record full phone numbers, names, clinical symptoms, diagnoses, session notes, or sensitive identifiers in this public repository.\n

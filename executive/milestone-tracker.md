@@ -1,11 +1,1 @@
-# Milestone Tracker
-
-- [x] M1 — ایجاد هسته و ثبت اولیه پروژه‌ها (2026-11-29)
-- [x] M2 — پالایش وضعیت پروژه‌ها و تعهدها (2026-11-29)
-- [x] M3 — check-in روزانه و جبران واقع‌بینانه (2026-12-01)
-- [x] M4 — چارچوب درآمد و هزینه، حریم‌خصوصی و بازبینی (2026-12-01)
-- [ ] M5 — مدیریت تماس‌های ازدست‌رفته و اپراتور
-- [ ] M6 — بازبینی هفتگی و گزارش
-- [ ] M7 — بهبود مستمر
-
-مرحله جاری: M5. هر اجرا یک مرحله؛ در صورت blocker آن را ثبت کن.
+# Milestone Tracker\n\n- [x] M1 — Core/project initial registry (2026-11-29)\n- [x] M2 — Project and commitment status cleanup (2026-11-29)\n- [x] M3 — Daily check-in and realistic recovery rules (2026-12-01)\n- [x] M4 — Privacy-safe financial framework and review (2026-12-01)\n- [x] M5 — Missed calls and reception workflow (2026-12-01)\n- [ ] M6 — Campaign funnel / landing-page readiness and measurement\n- [ ] M7 — AI Agent Factory content pipeline\n\nNext: M6. Verify real site readiness and privacy-safe conversion measurement before any paid campaign launch.\n
