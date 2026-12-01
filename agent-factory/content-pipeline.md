@@ -1,7 +1,7 @@
 # AI Agent Factory — Content Pipeline (Starter)
 
 ## Scope
-Produce one content asset per execution. This is a working template, not a publishing authorization.
+Produce one bounded content deliverable per execution. This is a working draft pipeline, not a publishing authorization.
 
 ## Source intake
 - Source/brief and audience:
@@ -26,13 +26,18 @@ Produce one content asset per execution. This is a working template, not a publi
 - Confirm links, offer, eligibility, service details and CTA before use.
 - No tracking pixels, audience targeting, paid promotion or external posting by this workflow.
 
-## Current blocker
-The exact source repository and live issue contents for the previously referenced X, LinkedIn and website article backlog were not verified in this run. Treat them as backlog references, not confirmed task briefs.
+## Verification checkpoint — 2026-12-01
+- The source repository `hamidevhko-svg/ai-agent-factory` and issue order were verified.
+- Issue #1 (X) was selected first: three independent posts plus an alternate version for post 1.
+- The linked daily brief Google Doc was not accessible to the connected Drive account (403 permission denied). Drafts therefore use only the issue's explicit instructions and general advice; no current news/status, statistics or source-dependent claims were added.
+- Draft saved in the source repository: [Issue #1 X draft](https://github.com/hamidevhko-svg/ai-agent-factory/blob/main/drafts/2026-12-01-issue-1-x.md).
+- Status: READY_FOR_REVIEW; not published.
+- Issues #2 (LinkedIn) and #3 (website article) remain pending.
 
 ## Draft record
-- Date:
-- Issue/link:
-- Asset:
-- Status: draft / review / approved / published
-- Reviewer and approval evidence:
-- Revision notes:
+- Date: 2026-12-01
+- Issue/link: https://github.com/hamidevhko-svg/ai-agent-factory/issues/1
+- Asset: X content bundle (3 posts + alternate for post 1)
+- Status: READY_FOR_REVIEW
+- Reviewer and approval evidence: pending
+- Revision notes: source brief permission unavailable; no current factual claims included
