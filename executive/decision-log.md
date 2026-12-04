@@ -10,13 +10,13 @@
 - Slack `#general` is executive exchange; ChatGPT is technical workspace; GitHub is durable memory. Reports are concise, not full transcript sync.
 
 ## 2026-12-01
-- M3: capacity-aware check-in, max three priorities, specific next actions/time-boxes, recovery without catch-up debt.
+- M3: capacity-aware check-in, maximum three priorities, concrete next actions/time boxes, recovery without catch-up debt.
 - Sensitive personal details remain out of public repository records.
-- M4: received income separated from expected/booked/invoiced amounts; private evidence-based reconciliation.
-- M5: minimal reception data, limited follow-up, no-contact respected, role separation and aggregate-only reports. No telephony vendor or paid integration.
-- M6 audit completed: campaign BLOCKED/pre-launch due to missing evidence/signoff. Audit documented in private campaign repo. No launch, paid promotion, tracking installation or external communication.
-- M7 starter content pipeline template committed. Source repo and issue backlog subsequently verified.
-- M7 Issue #1: X draft saved to `hamidevhko-svg/ai-agent-factory`; automated QA passed; human editorial approval remains pending. Linked Google Doc returned 403; draft avoids current-status claims.
-- M7 Issue #2: LinkedIn draft saved to `drafts/2026-12-02-issue-2-linkedin.md`, based on the explicit issue instructions only. Linked Google Drive brief was not relied on; no external/current claims. Draft includes main version, alternate opening, image suggestion and QA; READY_FOR_REVIEW, not published.
-- Next M7 backlog item: Issue #3 (website article). Issue #2 awaits human review.
-- No public publishing, scheduling, paid promotion, tracking or external communications were performed.
+- M4: distinguish received income from expected/booked/invoiced amounts; private evidence-based reconciliation.
+- M5: minimal reception data, limited follow-up, honor no-contact requests, role separation and aggregate-only reports; no paid telephony integration.
+- M6 audit complete: campaign remains BLOCKED/pre-launch due to missing evidence/signoff. No launch, paid promotion, tracking installation or external communication.
+- M7 starter content pipeline template committed. Source repository and issue backlog subsequently verified.
+- M7 Issue #1 X draft saved; automated QA passed; human editorial approval pending. Google Drive brief returned 403; no current-status claims added.
+- M7 Issue #2 LinkedIn draft saved based on explicit issue instructions; Google Drive brief not relied on; draft-only, human review pending.
+- M7 Issue #3 website article draft saved in `hamidevhko-svg/ai-agent-factory` at `drafts/2026-12-03-issue-3-website-article.md`; status `NEEDS_FACT_CHECK`. Draft follows issue's explicit structure, cites public guidance, and avoids identifying news-case details. Original Google Drive brief was not accessible/used. Verify article length and Iran support-line details, complete human fact-check/editorial review; do not publish without approval.
+- No public publishing, scheduling, paid promotion, tracking or external communications performed.
