@@ -5,7 +5,10 @@
 - [x] M3 — Daily check-in and realistic recovery rules (2026-12-01)
 - [x] M4 — Privacy-safe financial framework and review (2026-12-01)
 - [x] M5 — Missed calls and reception workflow (2026-12-01)
-- [x] M6 — Campaign readiness audit and privacy-safe measurement plan (2026-12-01; audit done, campaign BLOCKED)
-- [ ] M7 — AI Agent Factory content pipeline (in progress; starter template committed; Issue #1 X draft automated QA passed, awaiting human editorial approval; Issue #2 LinkedIn draft saved READY_FOR_REVIEW; Issue #3 website article draft saved NEEDS_FACT_CHECK; public support-number source checkpoint recorded 2026-12-04; article body word-count check completed 2026-12-05; Issue #13 website article draft saved 2026-12-06 NEEDS_HUMAN_REVIEW; original Drive brief unavailable; verify length and complete human/source review)
+- [x] M6 — Campaign readiness audit (2026-12-01; **NO-GO / PAUSED** per Session 01 decision 2026-12-07)
+- [ ] M7 — AI Agent Factory content pipeline (in progress; Issue #1, #2, #3, #13 drafts saved, awaiting human editorial review)
+- [x] M8 — Sub-agent specs strengthened + GitHub Actions health-check workflow active (`2026-12-07`; automated LLM reporting paused pending API key)
+- [x] M9 — Website `/plans/` + `تله‌ی رابطه سمی` + `هم‌مسیر`/`هم‌قدم` published + Drive-to-Git sync (`2026-12-07`)
+- [x] M10 — Bale `@hamidhmk_psy` 3x daily photo+text+article-link automation live (`2026-12-07`; 71 `READY` posts queued)
 
-Next: M7 remains open. Issue #13 website article draft was saved to the AI Agent Factory repository based on the exact GitHub Issue instructions and public UN/WHO sources. The linked Google Drive brief was not accessible/used. The draft requires word-count verification against the 1,000–1,300-word requirement and human editorial review. Website URL remains unconfirmed; no internal links were added. No publishing or scheduling performed. Issue #1 and #2 remain pending human review. No public launch, paid promotion or tracking installation approved.
+Next: Review & publish draft landing page `#1024` (`معماری رابطه با پول و رشد دارایی‌ها | ارزیابی و کوچینگ عملکرد`) on `hamidhmk.ir`, verify 1 card-to-card test order, and check `Liam CRM` (`plugins/liam-crm.zip`) + Telefonchy missed-call follow-up readiness.
