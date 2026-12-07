@@ -10,5 +10,6 @@
 - [x] M8 — Sub-agent specs strengthened + GitHub Actions health-check workflow active (`2026-12-07`; automated LLM reporting paused pending API key)
 - [x] M9 — Website `/plans/` + `تله‌ی رابطه سمی` + `هم‌مسیر`/`هم‌قدم` published + Drive-to-Git sync (`2026-12-07`)
 - [x] M10 — Bale `@hamidhmk_psy` 3x daily photo+text+article-link automation live (`2026-12-07`; 71 `READY` posts queued)
+- [x] M11 — Product `تله‌ی رابطه سمی` 7 downloads verified + card-to-card gateway enabled + test order verified/cancelled + `/money-architecture/` updated & live (`2026-12-07`)
 
-Next: Review & publish draft landing page `#1024` (`معماری رابطه با پول و رشد دارایی‌ها | ارزیابی و کوچینگ عملکرد`) on `hamidhmk.ir`, verify 1 card-to-card test order, and check `Liam CRM` (`plugins/liam-crm.zip`) + Telefonchy missed-call follow-up readiness.
+Next: Install/verify `Liam CRM` (`plugins/liam-crm.zip`) and Telefonchy missed-call follow-up readiness.
