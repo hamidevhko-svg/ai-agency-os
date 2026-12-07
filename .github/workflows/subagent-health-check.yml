@@ -1,0 +1,67 @@
+name: subagent-health-check
+
+# Daily at 08:00 Asia/Tehran (04:30 UTC) — checks that all 5 sub-agent specs
+# and their owned section report files exist and are non-empty.
+on:
+  schedule:
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-subagents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify sub-agent specs and section files
+        run: |
+          python3 - << 'EOF'
+          from pathlib import Path
+          import sys
+
+          required_files = [
+              "SYSTEM.md",
+              "agents/executive-agent.md",
+              "agents/accountability-agent.md",
+              "agents/finance-agent.md",
+              "agents/project-agent.md",
+              "agents/telephony-agent.md",
+              "executive/priorities.md",
+              "executive/milestone-tracker.md",
+              "executive/decision-log.md",
+              "operations/daily-checkin.md",
+              "operations/daily-review.md",
+              "operations/recovery-rules.md",
+              "goals/financial-goals.md",
+              "finance/income-tracker.md",
+              "finance/expense-tracker.md",
+              "finance/financial-review.md",
+              "projects/project-registry.md",
+              "telephony/missed-calls.md",
+              "telephony/followup-rules.md",
+              "telephony/operator-workflow.md",
+              "telephony/reception-daily-report.md",
+          ]
+
+          missing = []
+          empty = []
+          for rel in required_files:
+              p = Path(rel)
+              if not p.exists():
+                  missing.append(rel)
+              elif p.stat().st_size < 20:
+                  empty.append(rel)
+
+          print(f"Checked {len(required_files)} files.")
+          if missing:
+              print("MISSING:", missing)
+          if empty:
+              print("TOO_SMALL/EMPTY:", empty)
+
+          if missing or empty:
+              sys.exit(1)
+          print("ALL SUB-AGENT SPECS AND SECTION FILES OK.")
+          EOF
