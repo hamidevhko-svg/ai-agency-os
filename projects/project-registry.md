@@ -1,10 +1,9 @@
 # Project Registry
 
-| Project | Status | Evidence checked (2026-12-07 22:25 IRST) | Next action |
+| Project | Status | Evidence checked (2026-12-10) | Next action |
 |---|---|---|---|
-| **hamidhmk.ir (Store, Pages & Blog)** | **LIVE & VERIFIED** | `/plans/`, `تله‌ی رابطه سمی` (7 files), `هم‌مسیر`, `هم‌قدم`, `/money-architecture/`, rebuilt `/hamid-ketabforoosh/` & `/services/`, plus 2 new articles (`teen-crisis-violence-help-guide`, `accessibility-mental-health-practical-guide-2`) live; `weblogbaz_card_to_card` enabled. | Install/verify `plugins/liam-crm.zip` and Telefonchy missed-call follow-up tomorrow. |
-| **Bale Channel (`hamidhmk_psy`)** | **LIVE & AUTOMATED (3x/day)** | `posts.csv` synced with 82 rows (11 published, 71 `READY` with `hamidhmk.ir` article links + 71 PNG cards). `bale_publisher.py` upgraded to `sendPhoto`; `publish.yml` scheduled at 10:00, 16:00, 21:00 IRST. | Monitor scheduled runs. |
-| **AI Agent Factory** | **M7 COMPLETE** | Issue #1 (X) archived; Issue #2 (LinkedIn) approved & ready; Issue #3 & #13 published on `hamidhmk.ir`. | Publish Issue #2 to LinkedIn if desired. |
-| **Clipping YouTube (`clipping-youtube`)** | **AUTO-APPROVE PASS** | Both queued items in `approval_queue.json` reviewed; `AUTO_APPROVE_UNLESS_BLOCKED` kept. | Let scheduled autopilot publish. |
-| **AI Agency OS** | **M11 COMPLETE (API PAUSED)** | 5 sub-agent specs strengthened (`agents/*.md`); `.github/workflows/subagent-health-check.yml` active & passing. | Add LLM API secret later if automated section reporting is desired. |
-| **Jana Therapy Campaign** | **NO-GO / PAUSED** | Explicitly paused per Hamid's Session 01 decision (`2026-12-07`). | Keep paused unless reactivated by owner. |
+| **hamidhmk.ir (Store, Pages & Blog)** | **LIVE & VERIFIED per 2026-12-07 registry entry** | Registry records /plans/, service pages, money architecture and two articles as live; this run did not independently re-open the site. | M12: complete Liam CRM + Telefonchy preflight. Verify plugins/liam-crm.zip, provenance/version, environment, backup/staging and data permissions before requesting installation approval. |
+| **Bale Channel (hamidhmk_psy)** | **LIVE & AUTOMATED per 2026-12-07 registry entry** | Registry records 3x/day schedule and queued/published assets; no scheduled run was independently inspected today. | Monitor scheduled runs; no changes this run. |
+| **AI Agent Factory** | **M7 marked COMPLETE in registry; source issue-state reconciliation open** | Registry claims Issue #1 archived, #2 approved, #3/#13 published. Source repository returned Issues #1, #2, #3, #13 as open on 2026-12-10. | Reconcile approval and live-publication evidence before changing source issue states. |
+| **AI Agency OS** | **M11 COMPLETE per tracker** | M1–M11 checked in tracker; M6 remains NO-GO/PAUSED; M8 LLM reporting paused pending API key. | M12 Liam CRM + Telefonchy preflight. |
+| **Jana Therapy Campaign** | **NO-GO / PAUSED** | Explicitly paused per Session 01 decision (2026-12-07). | Keep paused unless owner reactivates. |
