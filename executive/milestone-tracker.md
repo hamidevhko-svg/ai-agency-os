@@ -11,8 +11,8 @@
 - [x] M9 — Website pages and service content published per 2026-12-07 registry
 - [x] M10 — Bale channel scheduled publishing automation live per 2026-12-07 registry
 - [x] M11 — Product downloads/payment flow verification and money architecture page per 2026-12-07 registry
-- [ ] M12 — Liam CRM + Telefonchy operational preflight (started 2026-12-10; checklist and safety gates documented; installation, activation and live-call testing not performed)
+- [ ] M12 — Liam CRM + Telefonchy operational preflight (started 2026-12-10; checklist and safety gates documented; read-only WordPress inventory checked 2026-12-12: Liam plugin is installed and active at v0.2.0; Telefonchy is not present in the 20 listed plugins; ZIP provenance, CRM configuration, call routing, backup/staging and permissions remain unverified; no activation or live-call testing performed)
 
-Next: complete M12 only after the plugin artifact, access, backup/staging, CRM data handling, call-routing ownership and test consent are verified. No installation, activation, live calls or outbound follow-up without explicit approval.
+Next: continue M12 only after the Liam plugin artifact/provenance, WordPress environment, backup/staging, CRM data permissions, Telefonchy account/number ownership, routing and test consent are verified. No installation, activation, live calls or outbound follow-up without explicit approval.
 
 Tracker note: M7 completion claims in this tracker/project registry conflict with open Issue states in hamidevhko-svg/ai-agent-factory observed 2026-12-10. Treat issue state as unresolved metadata, not proof of publication or non-publication; reconcile against live URLs and approval records before changing issue state.
