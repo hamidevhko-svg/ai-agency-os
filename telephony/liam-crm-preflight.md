@@ -39,3 +39,19 @@
 
 ## Next bounded step
 Verify the artifact and non-production environment read-only. If those cannot be inspected with existing authorized access, report the exact access blocker and wait. Do not install, activate, migrate data, initiate calls/messages or bypass permissions.
+
+## Latest evidence — 2026-12-27 (read-only WordPress inventory)
+An authorized Easy MCP AI WordPress plugin-list call was available and completed with `include_mu_dropins=true` and `skip_update_check=true` (no outbound update check). It returned **22 plugin/drop-in entries and zero warnings**.
+
+Relevant rows:
+- `liam-crm/liam-crm.php`: **active**, version **2.1.5**, author metadata **Hamid Ketabforoosh**, modified **2026-12-21T16:01:51Z**, auto-update disabled.
+- `liam/liam.php`: **inactive**, version **0.2.0**.
+- `updraftplus/updraftplus.php`: **active**, version **1.26.17**.
+- No separate Telefonchy WordPress plugin appeared in this inventory. This does not establish whether an external Telefonchy account/service exists.
+
+This confirms the currently listed WordPress plugin identifiers, statuses and metadata only. It does **not** establish the installed package's trusted release source, ZIP checksum, code integrity, configuration, backup/restore readiness, CRM data permissions, Telefonchy account/token/service_id, number ownership, webhook security or call routing. The earlier public search also did not find a trusted public release artifact/checksum matching Liam CRM v2.1.5.
+
+No plugin source files, ZIP contents, CRM records, contact data, credentials, call logs or webhook payloads were accessed. No API request, update, installation, activation, configuration change, data migration, call, message or spending occurred.
+
+## Next bounded step
+Obtain the trusted Liam CRM v2.1.5 release artifact/source and checksum from the owner or an already-authorized source, and confirm a non-production/read-only target. Then verify the artifact and continue the remaining M12 gates. Keep secrets and raw contact/CDR data out of Slack and public repository records.
